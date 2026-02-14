@@ -1,0 +1,11 @@
+# Arquivos cimpilados do Python 
+__pycache__/
+*.pyc
+
+#Configração do Visual Studio Code
+.vscode/
+
+# Arquivos do do sistema
+
+.DS_Store
+Thumbs.db 
